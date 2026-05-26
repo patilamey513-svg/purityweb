@@ -1,0 +1,14 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Purity Web",
+  "orientation": "any",
+  "scope": "//purityweb/",
+  "short_name": "Purity",
+  "start_url": "//purityweb/",
+  "theme_color": "#ffffff",
+  "id": "https://patilamey513-svg.github.io/purityweb/",
+  "description": "This is a Water Purity Web Application built using HTML for PWA.",
+  "lang": "en"
+}
